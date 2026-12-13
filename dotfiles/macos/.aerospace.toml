@@ -286,7 +286,8 @@ esc = 'mode main'
     run = 'move-node-to-workspace 1'
 
 [[on-window-detected]]
-    if.app-name-regex-substring = 'Cursor'
+    # Cursor has been renamed to Grok Build
+    if.app-name-regex-substring = 'Grok Build'
     check-further-callbacks = true
     run = ['move-node-to-workspace 2', 'layout h_accordion']
 
